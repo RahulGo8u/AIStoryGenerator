@@ -451,7 +451,7 @@ flowchart LR
 
 - Text only, small requests, low cost per episode. A usage log and an optional cap provide control. [Recommendation]
 - Data sent to Gemini includes the story, series rules and the written character description. Retention depends on the Gemini terms for your key and must be checked (N6). The app does not assume that requests are private. [Confirmed]
-- Models available to your key were checked on 4 December 2026 and include `gemini-2.5-flash`, `gemini-2.5-pro`, `gemini-flash-latest`, `gemini-pro-latest`, `gemini-flash-lite-latest` and several newer 3.x models. [Verified] The model per operation is a setting (FR-063), not a code constant.
+- Models were checked against your key on 4 December 2026 with real requests. These respond: `gemini-flash-latest`, `gemini-pro-latest`, `gemini-flash-lite-latest`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3.6-flash` and `gemini-3.1-pro-preview`. The `gemini-2.5-flash` and `gemini-2.5-pro` models are **listed by the API but return 404** ("no longer available to new users"), so a model list is not proof that a model works. [Verified] The model per operation is a setting (FR-063), not a code constant. The interim default is `gemini-flash-latest`, with `gemini-pro-latest` as the likely choice for prompt writing (open question N5).
 
 ---
 
