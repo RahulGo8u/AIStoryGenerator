@@ -1,0 +1,33 @@
+# Secrets: never commit. This repository is public.
+.env
+.env.*
+!.env.example
+
+# Local data: reference photos and backups stay on this machine
+data/
+backups/
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Vercel
+.vercel/
